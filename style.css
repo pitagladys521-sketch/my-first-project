@@ -1,0 +1,144 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e2f; /* dark background */
+    color: white;
+    margin: 10%;
+    padding: 20px;
+    font-size: 25px;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #111827;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+  
+    
+}
+
+.navlist {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    
+    justify-content: space-between;
+   
+}
+
+.navlist a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+   
+      
+}
+
+.navlist a:hover {
+    color: #00bfff;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-top: 30px;
+}
+
+h1, h2, h3 {
+    color: #00bfff;
+}
+
+/* Center image */
+img {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+/* Typing bubble */
+.typing-bubble {
+    background-color: #374151;
+    color: white;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+/* Sections */
+section {
+    margin: 40px 0;
+}
+
+/* Cards */
+.card, .project-card {
+    background-color: #2d3748;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.education-cards,
+.projects-container {
+    display: grid;
+    gap: 20px;
+}
+
+/* Skills */
+.skills-list {
+    list-style: square;
+    padding-left: 20px;
+}
+
+/* Contact form */
+.contact-form {
+    background-color: #2d3748;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form-row {
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #009acd;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 16px;
+}
+contact-item {
+    color: white;
+}
+.x {
+    color: white;
+    text-decoration: none;
+}
